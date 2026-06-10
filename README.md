@@ -22,9 +22,8 @@ I am a passionate Front-End Developer dedicated to building modern, responsive, 
 ```bash
 resumes/
 │
-├── frontend-developer-resume.pdf
-├── react-developer-resume.pdf
-└── updated-resume.pdf
+├── Sudipta_Ghoshal_Frontend_Developer.pdf
+└── Sudipta_Ghoshal_Cover_Letter.pdf
 ```
 
 ## Purpose
