@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudipta Ghoshal - Cover Letter</title>
+    <style>
+      /* Base Styling */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #e9ecef;
+        margin: 0;
+        padding: 40px 20px;
+      }
+      /* Paper Simulation */
+      .page {
+        background: #ffffff;
+        max-width: 210mm; /* Standard A4 Width */
+        margin: 0 auto;
+        padding: 50px 60px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        box-sizing: border-box;
+      }
+      /* Header Styling */
+      header {
+        border-bottom: 2px solid #2c3e50;
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+      h1 {
+        margin: 0;
+        color: #2c3e50;
+        font-size: 32px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+      .contact-info {
+        font-size: 14px;
+        color: #555;
+        margin-top: 10px;
+      }
+      .contact-info a {
+        color: #2980b9;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      /* Body Typography */
+      .date-recipient {
+        margin-bottom: 30px;
+        font-size: 15px;
+      }
+      .body-text p {
+        margin-bottom: 18px;
+        text-align: justify;
+        font-size: 15px;
+      }
+      .signature {
+        margin-top: 40px;
+        font-size: 15px;
+      }
+      /* Print Settings for PDF Export */
+      @media print {
+        body {
+          background-color: transparent;
+          padding: 0;
+        }
+        .page {
+          box-shadow: none;
+          max-width: 100%;
+          padding: 0;
+          margin: 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <header>
+        <h1>Sudipta Ghoshal</h1>
+        <div class="contact-info">
+          Kolkata, West Bengal | +91-9330549084 |
+          <a href="mailto:ghoshalsudipta36@gmail.com"
+            >ghoshalsudipta36@gmail.com</a
+          ><br />
+          <a
+            href="https://www.linkedin.com/in/sudipta-frontend-dev/"
+            target="_blank"
+            >LinkedIn</a
+          >
+          |
+          <a href="https://github.com/Sudipta-Ghoshal" target="_blank"
+            >GitHub</a
+          >
+        </div>
+      </header>
+
+      <div class="date-recipient">
+        <p><strong>Date:</strong> <span id="dynamic-date"></span></p>
+        <p>
+          <strong>Hiring Manager</strong><br />
+          [Insert Company Name]<br />
+          [Insert Company Address or City]
+        </p>
+      </div>
+
+      <div class="body-text">
+        <p>Dear Hiring Manager,</p>
+
+        <p>
+          I am writing to apply for the Frontend Developer position at [Insert
+          Company Name]. I have 3 years of professional experience building
+          responsive web applications, and I specialize in turning complex UI
+          designs into clean, maintainable code.
+        </p>
+
+        <p>
+          During my tenure at Esolz Technologies, I built user interfaces for
+          dedicated client projects using HTML5, CSS3, JavaScript, and
+          Bootstrap. I successfully transformed complex Figma and PSD designs
+          into fully responsive web pages. I also took the initiative to
+          modernize a legacy Bootstrap codebase, replacing outdated float-based
+          layouts with modern CSS standards. To ensure our websites were
+          inclusive, I implemented ARIA accessibility standards and tested pages
+          using axe DevTools.
+        </p>
+
+        <p>
+          I am very comfortable working alongside backend teams to structure
+          frontend layouts that support dynamic data binding. Currently, my
+          primary focus is expanding my skills in the React ecosystem, using
+          React.js, Next.js, and modern JavaScript to build scaleable Single
+          Page applications.
+        </p>
+
+        <p>
+          I would love the opportunity to bring my strong foundation in UI
+          development and my growing React skills to your team. I have attached
+          my resume for your review and hope to speak with you soon.
+        </p>
+
+        <p>Thank you for your time and consideration.</p>
+      </div>
+
+      <div class="signature">
+        <p>Sincerely,</p>
+        <p><strong>Sudipta Ghoshal</strong></p>
+      </div>
+    </div>
+
+    <script>
+      const dateElement = document.getElementById("dynamic-date");
+      const today = new Date();
+      const options = { year: "numeric", month: "long", day: "numeric" };
+      // This formats the date as "April 18, 2026" depending on the current date
+      dateElement.textContent = today.toLocaleDateString("en-US", options);
+    </script>
+  </body>
+</html>
